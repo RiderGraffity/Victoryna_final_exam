@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36717.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Victoryna_final_exam", "Victoryna_final_exam.csproj", "{688034C2-19BD-4C76-B5C7-BC7A8C3A396D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{688034C2-19BD-4C76-B5C7-BC7A8C3A396D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{688034C2-19BD-4C76-B5C7-BC7A8C3A396D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{688034C2-19BD-4C76-B5C7-BC7A8C3A396D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{688034C2-19BD-4C76-B5C7-BC7A8C3A396D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1B2A4E87-FB4D-4437-842F-1EE32707D904}
+	EndGlobalSection
+EndGlobal
